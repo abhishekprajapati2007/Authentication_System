@@ -1,6 +1,6 @@
-const express = required("express")
-const mongoose = required ('mongooose')
-const cors = required('cors')
+const express = require("express")
+const mongoose = require('mongooose')
+const cors = require('cors')
 
 const EmployeeModel = require("./models/Employee")
 const app = express()
